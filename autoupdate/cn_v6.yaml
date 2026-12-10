@@ -1,6 +1,6 @@
 payload:
   # https://github.com/gaoyifan/china-operator-ip
-  # 2026-12-09 11:16:49
+  # 2026-12-10 15:21:32
   # Total: 1287
   - "2001:250::/30"
   - "2001:254::/33"
